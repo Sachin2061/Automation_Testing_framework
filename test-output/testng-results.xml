@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-24T12:24:01 IST" name="Suite" finished-at="2025-08-24T12:24:10 IST" duration-ms="9259">
+    <groups>
+      <group name="regression">
+        <method signature="Register_User_Test.Home_page_visible()[pri:1, instance:pagetestutility.Register_User_Test@4988d8b8]" name="Home_page_visible" class="pagetestutility.Register_User_Test"/>
+        <method signature="Register_User_Test.Click_On_register_Btn()[pri:2, instance:pagetestutility.Register_User_Test@4988d8b8]" name="Click_On_register_Btn" class="pagetestutility.Register_User_Test"/>
+        <method signature="Register_User_Test.Check_User_signupVisible()[pri:3, instance:pagetestutility.Register_User_Test@4988d8b8]" name="Check_User_signupVisible" class="pagetestutility.Register_User_Test"/>
+        <method signature="Register_User_Test.sendDetails()[pri:4, instance:pagetestutility.Register_User_Test@4988d8b8]" name="sendDetails" class="pagetestutility.Register_User_Test"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="Register_User_Test.Home_page_visible()[pri:1, instance:pagetestutility.Register_User_Test@4988d8b8]" name="Home_page_visible" class="pagetestutility.Register_User_Test"/>
+        <method signature="Register_User_Test.Click_On_register_Btn()[pri:2, instance:pagetestutility.Register_User_Test@4988d8b8]" name="Click_On_register_Btn" class="pagetestutility.Register_User_Test"/>
+        <method signature="Register_User_Test.Check_User_signupVisible()[pri:3, instance:pagetestutility.Register_User_Test@4988d8b8]" name="Check_User_signupVisible" class="pagetestutility.Register_User_Test"/>
+        <method signature="Register_User_Test.sendDetails()[pri:4, instance:pagetestutility.Register_User_Test@4988d8b8]" name="sendDetails" class="pagetestutility.Register_User_Test"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-08-24T12:24:01 IST" name="Register_User_Test" finished-at="2025-08-24T12:24:10 IST" duration-ms="9259">
+      <class name="pagetestutility.Register_User_Test">
+        <test-method is-config="true" signature="launchUrl(java.lang.String)[pri:0, instance:pagetestutility.Register_User_Test@4988d8b8]" started-at="2025-08-24T12:24:01 IST" name="launchUrl" finished-at="2025-08-24T12:24:08 IST" duration-ms="6997" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchUrl -->
+        <test-method signature="Home_page_visible()[pri:1, instance:pagetestutility.Register_User_Test@4988d8b8]" started-at="2025-08-24T12:24:08 IST" name="Home_page_visible" finished-at="2025-08-24T12:24:08 IST" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Home_page_visible -->
+        <test-method signature="Click_On_register_Btn()[pri:2, instance:pagetestutility.Register_User_Test@4988d8b8]" started-at="2025-08-24T12:24:08 IST" name="Click_On_register_Btn" finished-at="2025-08-24T12:24:09 IST" duration-ms="829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Click_On_register_Btn -->
+        <test-method signature="Check_User_signupVisible()[pri:3, instance:pagetestutility.Register_User_Test@4988d8b8]" started-at="2025-08-24T12:24:09 IST" name="Check_User_signupVisible" finished-at="2025-08-24T12:24:09 IST" duration-ms="63" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Check_User_signupVisible -->
+        <test-method signature="sendDetails()[pri:4, instance:pagetestutility.Register_User_Test@4988d8b8]" started-at="2025-08-24T12:24:09 IST" name="sendDetails" finished-at="2025-08-24T12:24:10 IST" duration-ms="1196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sendDetails -->
+      </class> <!-- pagetestutility.Register_User_Test -->
+    </test> <!-- Register_User_Test -->
+  </suite> <!-- Suite -->
+</testng-results>
