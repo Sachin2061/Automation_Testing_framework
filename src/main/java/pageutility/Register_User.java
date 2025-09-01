@@ -5,6 +5,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 import baselibrary.BaseLibrary;
+import io.opentelemetry.exporter.logging.SystemOutLogRecordExporter;
 
 public class Register_User extends BaseLibrary
 {
@@ -79,7 +80,10 @@ public class Register_User extends BaseLibrary
 		ClickOnTitleBtn.click();
 		ClickOnPasswordbtn.sendKeys("sachin@123");
 	}
-	
+	public void edOFtask()
+	{
+		System.out.println("autoatin done");
+	}
 	
 	
 	
